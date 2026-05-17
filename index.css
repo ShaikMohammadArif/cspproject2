@@ -1,0 +1,98 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.sidebar {
+    height: 700px;
+    width: 300px;
+    background-color: gray;
+    padding: 0px 5px;
+    border-radius: 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.sidebar li {
+    list-style-type: none;
+    margin-top: 50px;
+    padding: 10px 10px;
+}
+
+h1 {
+    padding: 10px;
+    text-decoration: dotted;
+}
+
+.sidebar li:hover {
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.4);
+}
+
+h1:hover {
+    box-shadow: 5px 5px 10px wheat;
+    background-color: blanchedalmond;
+}
+
+.main {
+    background-color: rgb(158, 158, 148);
+       display: flex;
+    border-radius: 16px;
+    overflow: auto;
+    padding: 0 1.5rem 0 1.5rem;
+}
+
+.badge {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.sticky-nav {
+    position: sticky;
+    top: 0px;
+    background-color: black;
+    width: 1400px;
+    height: 100px;
+    padding: 10px 10px;
+    justify-content: space-between;
+    
+}
+
+.sticky-nav h2{
+    color: white;
+    text-align: center;
+}
+
+.sticky-nav button {
+    margin-right: 0px;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+
+.video-section {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: wheat;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.video-section h2 {
+    margin-bottom: 20px;
+}
+
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.video-container video {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
